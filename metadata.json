@@ -1,0 +1,6 @@
+{
+  "name": "Infinity Chat",
+  "description": "Infinity Chat - A high-fidelity, secure, feature-rich chat application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
